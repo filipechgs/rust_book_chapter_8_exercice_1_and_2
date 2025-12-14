@@ -1,0 +1,1 @@
+Sharing my solution to The Rust Book exercices (https://doc.rust-lang.org/book/ch08-03-hash-maps.html). No IA on solving, just me and the documentation.
